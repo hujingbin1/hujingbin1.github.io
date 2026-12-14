@@ -4,6 +4,22 @@
 
 <div class="featured-papers">
   <article class="featured-paper">
+    <a class="featured-paper-image" href="https://arxiv.org/abs/2612.18832" aria-label="Open VoiceJudge paper">
+      <img src="https://arxiv.org/html/2612.18832v1/figures/fig4.png" alt="VoiceJudge architecture for scoring and comparing two utterances" loading="lazy">
+    </a>
+    <div class="featured-paper-content">
+      <a class="featured-paper-title" href="https://arxiv.org/abs/2612.18832">VoiceJudge: Human-Aligned Reward Models for Multidimensional Speech Evaluation and Post-Training</a><span class="contribution-tag">First author</span>
+      <p class="featured-paper-authors"><strong>Jingbin Hu</strong>, Wenkang Hou, Jianguo Zheng, Haoyu Zhang, et al.</p>
+      <p class="featured-paper-meta">arXiv, 2026</p>
+      <p class="featured-paper-links"><a href="https://arxiv.org/abs/2612.18832">Paper</a><a href="https://aslp-lab.github.io/VoiceJudge-demo-page/">Demo</a><a href="https://github.com/ASLP-lab/VoiceJudge">Code</a><a href="https://huggingface.co/collections/ASLP-lab/voicejudge">Models</a></p>
+      <ul class="featured-paper-points">
+        <li>Scores synthesized Chinese speech across nine perceptual dimensions using audio alone.</li>
+        <li>Listeners preferred the VoiceJudge-trained Qwen3-TTS model in 59.2% of naturalness comparisons.</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="featured-paper">
     <a class="featured-paper-image" href="https://arxiv.org/abs/2601.10629" aria-label="Open VoiceSculptor paper">
       <img src="{{ '/images/papers/voicesculptor.png' | relative_url }}" alt="VoiceSculptor framework overview" loading="lazy">
     </a>
