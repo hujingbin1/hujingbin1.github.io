@@ -6,6 +6,7 @@
 
 ### First- and Co-first-Author Papers
 
+- [VoiceJudge: Human-Aligned Reward Models for Multidimensional Speech Evaluation and Post-Training](https://arxiv.org/abs/2612.18832) <span class="venue">· arXiv 2026</span>
 - [VoiceSculptor: Your Voice, Designed By You](https://arxiv.org/abs/2601.10629) <span class="venue">· arXiv 2026</span>
 - [OmniCodec: Low Frame Rate Universal Audio Codec with Semantic-Acoustic Disentanglement](https://arxiv.org/abs/2603.20638) <span class="venue">· Interspeech 2026 · Oral</span>
 - [Preference Optimization with LALM Feedback for Continuous Autoregressive Non-Verbal Vocalization Generation](https://arxiv.org/abs/2609.11260) <span class="venue">· ISCSLP 2026 NVVSpeech Challenge, Track 2</span>
