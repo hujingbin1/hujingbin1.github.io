@@ -2,6 +2,7 @@
 
 ## 💻 Selected Research Projects
 
+- **[VoiceJudge](https://github.com/ASLP-lab/VoiceJudge)** — Nine audio-only reward models trained on human preferences for speech evaluation and text-to-speech post-training.
 - **[VoiceSculptor](https://github.com/ASLP-lab/VoiceSculptor)** — Instruction-based voice design and high-fidelity voice cloning, developed with ASLP Lab and collaborators.
 - **[WenetSpeech-Wu](https://github.com/ASLP-lab/WenetSpeech-Wu-Repo)** — A large-scale Wu dialect speech corpus with multidimensional annotations, benchmarks, and models.
 - **[M5-TTS](https://github.com/ASLP-lab/M5-TTS)** — A compact multilingual and multi-dialect TTS language model designed for efficient inference and voice cloning.
